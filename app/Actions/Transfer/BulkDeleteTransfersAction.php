@@ -1,0 +1,20 @@
+<?php
+
+declare(strict_types=1);
+
+namespace App\Actions\Transfer;
+
+use App\Services\Transfer\TransferService;
+
+class BulkDeleteTransfersAction
+{
+    public function __construct(
+        private readonly TransferService $transferService,
+    ) {}
+
+    /** @param array<int, string> $ids */
+    public function execute(array $ids): void
+    {
+        $this->transferService->bulkDeleteTransfers($ids);
+    }
+}

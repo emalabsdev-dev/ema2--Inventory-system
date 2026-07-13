@@ -1,0 +1,39 @@
+* text=auto eol=lf
+
+# PHP
+*.php text diff=php
+
+# JavaScript/TypeScript
+*.js text
+*.jsx text
+*.ts text diff=typescript
+*.tsx text diff=typescript
+
+# Styles
+*.css text
+*.scss text
+
+# Other
+*.blade.php text
+*.json text
+*.xml text
+*.yml text
+*.yaml text
+*.md text
+*.env text
+*.gitignore text
+*.editorconfig text
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.svg text
+*.eot binary
+*.ttf binary
+*.woff binary
+*.woff2 binary
+*.zip binary
+*.tar.gz binary

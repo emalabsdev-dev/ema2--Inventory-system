@@ -1,0 +1,93 @@
+{
+    "$schema": "https://www.schemastore.org/package.json",
+    "name": "inventorypro",
+    "version": "1.0.0",
+    "description": "Professional React frontend for InventoryPro, an enterprise inventory management SaaS built with Laravel.",
+    "private": true,
+    "license": "MIT",
+    "author": "EMA2 Labs",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/emalabsdev-dev/ema2--Inventory-system.git"
+    },
+    "bugs": {
+        "url": "https://github.com/emalabsdev-dev/ema2--Inventory-system/issues"
+    },
+    "homepage": "https://github.com/emalabsdev-dev/ema2--Inventory-system#readme",
+    "keywords": [
+        "inventory",
+        "saas",
+        "laravel",
+        "react",
+        "typescript",
+        "postgresql",
+        "warehouse",
+        "openapi"
+    ],
+    "type": "module",
+    "engines": {
+        "node": ">=22",
+        "npm": ">=10"
+    },
+    "scripts": {
+        "build": "vite build",
+        "dev": "vite",
+        "coverage:frontend": "npm run build",
+        "e2e": "playwright test",
+        "e2e:install": "playwright install chromium",
+        "e2e:setup": "php artisan demo:install --force",
+        "e2e:report": "playwright show-report",
+        "lint": "eslint resources/js/ --ext .ts,.tsx",
+        "typecheck": "tsc --noEmit",
+        "format": "prettier --write resources/js/**/*.{ts,tsx,css}",
+        "prepare": "husky"
+    },
+    "lint-staged": {
+        "*.{ts,tsx}": [
+            "eslint --fix",
+            "prettier --write"
+        ],
+        "*.{css,json,md}": [
+            "prettier --write"
+        ]
+    },
+    "devDependencies": {
+        "@eslint/js": "^10.0.1",
+        "@playwright/test": "^1.57.0",
+        "@tailwindcss/vite": "^4.0.0",
+        "@types/react": "^19.2.17",
+        "@types/react-dom": "^19.2.3",
+        "@typescript-eslint/eslint-plugin": "^8.62.1",
+        "@typescript-eslint/parser": "^8.62.1",
+        "@vitejs/plugin-react": "^6.0.3",
+        "concurrently": "^9.0.1",
+        "eslint": "^10.6.0",
+        "eslint-config-prettier": "^10.1.8",
+        "eslint-plugin-react-hooks": "^7.1.1",
+        "husky": "^9.1.7",
+        "laravel-vite-plugin": "^3.1",
+        "lint-staged": "^17.0.8",
+        "prettier": "^3.9.4",
+        "tailwindcss": "^4.0.0",
+        "typescript": "^6.0.3",
+        "vite": "^8.0.0"
+    },
+    "dependencies": {
+        "@hookform/resolvers": "^5.4.0",
+        "@tanstack/react-query": "^5.101.2",
+        "@tanstack/react-table": "^8.21.3",
+        "axios": "^1.18.1",
+        "class-variance-authority": "^0.7.1",
+        "clsx": "^2.1.1",
+        "lucide-react": "^1.23.0",
+        "react": "^19.2.7",
+        "react-dom": "^19.2.7",
+        "react-hook-form": "^7.80.0",
+        "react-is": "^19.2.7",
+        "react-router-dom": "^7.18.1",
+        "recharts": "^3.9.2",
+        "tailwind-merge": "^3.6.0",
+        "zod": "^4.4.3",
+        "zustand": "^5.0.14"
+    }
+}

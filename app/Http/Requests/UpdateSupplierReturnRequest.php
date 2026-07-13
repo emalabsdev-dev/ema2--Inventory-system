@@ -1,0 +1,18 @@
+<?php
+
+declare(strict_types=1);
+
+namespace App\Http\Requests;
+
+class UpdateSupplierReturnRequest extends BaseSupplierReturnRequest
+{
+    public function authorize(): bool
+    {
+        return $this->user()?->can('supplier-returns.edit') ?? false;
+    }
+
+    protected function isStore(): bool
+    {
+        return false;
+    }
+}
